@@ -20,4 +20,4 @@ API desenvolvida para o gerenciamento de acervos literários, permitindo o cadas
 ## 📖 Endpoints Principais
 * `POST /api/livros`: Cadastra um novo livro.
 * `GET /api/livros`: Lista todos os livros cadastrados.
-* * `DELETE /api/livros/{id}`: Remove permanentemente um livro do acervo utilizando o seu ID.
+* `DELETE /api/livros/{id}`: Remove permanentemente um livro do acervo utilizando o seu ID.
